@@ -26,6 +26,6 @@ Once I have some content to post on the site, I can push it to GitHub and a GitH
 
 ## Other Blog Content
 
-While the bulk of this post was 30 minutes to see it on site, I spent quite a lot of time figuring out how to list posts by tag so that users can find certain types of projects they are interested in. Every post has tag metadata that I use to categorize each post. This particular post has the tag "Static-Site-Generation". To see this page, you can click [here](/posts-by-tag.html) or click on "Posts by Tag" at the top of the site.
+While the bulk of this post was 30 minutes to see it on site, I spent quite a lot of time figuring out how to list posts by tag so that users can find certain types of projects they are interested in. Every post has tag metadata that I use to categorize each post. This particular post has the tag "Static-Site-Generation". To see this page, you can click [here](/cv/posts-by-tag) or click on "Posts by Tag" at the top of the site.
 
-There is also an [About Me](/about-me) page that just lists a bit of personal information about me, like hobbies.
+There is also an [About Me](/cv/about-me) page that just lists a bit of personal information about me, like hobbies.
