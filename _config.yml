@@ -26,7 +26,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   I have used over the years through the completion of projects, both in a professional setting
   and in my free time. It is my hope that you find something here
   that piques your interest in considering me for hire.
-baseurl: "/cv" # the subpath of your site, e.g. /blog
+baseurl: "/portfolio" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 github_username:  zacharylott94

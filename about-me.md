@@ -3,6 +3,7 @@ layout: default
 title: About Me
 date: 2026-08-16
 categories:
+permalink:
 ---
 # About Me
 
