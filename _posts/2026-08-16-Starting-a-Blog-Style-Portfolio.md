@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Starting a Blog Style Curriculum Vitae
+title: Starting a Blog Style Portfolio
 date: 2026-08-16
 tags:
   - Static-Site-Generation
 ---
 ## Motivation
 
-I am a generalist. Sure, I have a Bachelor's in Software Engineering, but I don't prefer computer work. I prefer the satisfaction of physical builds. I also have lots of skills and hobbies that just do not fit on a concise resume, and as a result, I get the feeling that my resume is weak. Rather than bang my head against a resume that hasn't gotten me far, I figured I would try a different approach. This is that different approach: a blog style CV where I post about current and past projects in order to showcase my varied skills and interests.
+I am a generalist. Sure, I have a Bachelor's in Software Engineering, but I don't prefer computer work. I prefer the satisfaction of physical builds. I also have lots of skills and hobbies that just do not fit on a concise resume, and as a result, I get the feeling that my resume is weak. Rather than bang my head against a resume that hasn't gotten me far, I figured I would try a different approach. This is that different approach: a blog style portfolio where I post about current and past projects in order to showcase my varied skills and interests.
 
 ## The Structure
 
